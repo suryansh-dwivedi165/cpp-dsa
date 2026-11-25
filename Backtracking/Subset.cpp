@@ -16,5 +16,6 @@ void printSubsets(string str, string subset) {
 }
 int main() {
     printSubsets("abc", " ");
+    printSubsets("abc", " ");
     return 0;
-}
+} 
