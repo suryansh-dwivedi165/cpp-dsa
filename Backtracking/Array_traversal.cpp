@@ -6,7 +6,7 @@ int *changeArr(int arr[], int n, int i) {
         return arr;
     }
     arr[i] = i + 1;
-    changeArr(arr, n, i + 1);
+    changeArr(arr, n, i + 1)
     arr[i] = arr[i] - 2;
 } 
 
