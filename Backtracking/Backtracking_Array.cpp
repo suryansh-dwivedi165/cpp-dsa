@@ -2,7 +2,7 @@
 using namespace std;
 int *backtracking_array(int *arr, int n, int i) {
     if(i == n) {
-        return arr;
+        return arr
     }
     
     arr[i] = i + 1;
