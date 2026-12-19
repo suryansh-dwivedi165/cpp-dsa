@@ -20,6 +20,9 @@ void primeNumber(int n) {
 }
 int main() {
     int n = 13;
+    long float age = 45.0;
+
+    cout << sizeof(age) << " ";
 
     primeNumber(n);
     return 0;
