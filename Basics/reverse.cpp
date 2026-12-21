@@ -16,3 +16,4 @@ int main() {
 }
 
 // Time complexity => O(n + n) => O(2n) => O(n) 
+// Space Complexity => O(n) 
