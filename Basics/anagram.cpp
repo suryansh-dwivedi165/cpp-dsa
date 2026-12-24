@@ -30,3 +30,6 @@ int main() {
         cout << "String isd not anagram";
     return 0;
 }
+
+// Time complexity => O(n + m) 
+// Space complex  ity => O(1) 
